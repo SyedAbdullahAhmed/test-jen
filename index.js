@@ -8,7 +8,11 @@ app.get('/', (req, res) => {
 app.get('/new', (req, res) => {
   res.send('Hello World new!');
 });
+app.get('/health', (req, res) => {
+  res.send('Hello World new!');
+});
 
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);
 });
+
